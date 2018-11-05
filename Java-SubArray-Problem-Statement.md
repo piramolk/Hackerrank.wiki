@@ -12,9 +12,9 @@ We define the following:
 The first line contains a single integer, n, denoting the length of array A= [a0,a1,a2...an-1]. 
 The second line contains n space-separated integers describing each respective element,ai, in array A.
 
-## Constraints
+### Constraints
 1 <= n <= 100
 -10^4 < ai < 10^4
 
-# Output Format
+###  Output Format
 Print the number of subarrays of  having negative sums.
